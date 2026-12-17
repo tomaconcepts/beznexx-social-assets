@@ -1,0 +1,17 @@
+{
+  "campaign_id": "fn_hero_six_06_opportunity_2026_12_17",
+  "template_key": "social-ops-insta-04-hero-series",
+  "html_template": "social-ops-insta-04-hero-series.html",
+  "renderer": "puppeteer",
+  "rendered_at": "2026-12-17T11:23:55.836Z",
+  "source_draft": "campaigns/instagram/drafts/2027-01-01-hero-six-06-opportunity-v1.md",
+  "image_files": [
+    "instagram/2026/12/fn_hero_six_06_opportunity_2026_12_17/social-ops-insta-04-hero-series-slide-1-v1.jpg",
+    "instagram/2026/12/fn_hero_six_06_opportunity_2026_12_17/social-ops-insta-04-hero-series-slide-2-v1.jpg"
+  ],
+  "slide_count": 2,
+  "checksum_sha256": [
+    "66bbd937eeffa3aed2051dc2cd2af9bdb6a337f2b785570cc1448665b46437dc",
+    "e9b71e5944b95f86a61ce5917e25f42b5e5d263d68485729e357b9f89dd006c5"
+  ]
+}
