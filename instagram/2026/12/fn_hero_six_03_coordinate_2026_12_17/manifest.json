@@ -3,15 +3,15 @@
   "template_key": "social-ops-insta-04-hero-series",
   "html_template": "social-ops-insta-04-hero-series.html",
   "renderer": "puppeteer",
-  "rendered_at": "2026-12-17T11:23:06.185Z",
-  "source_draft": "campaigns/instagram/drafts/2026-12-25-hero-six-03-coordinate-v1.md",
+  "rendered_at": "2026-12-22T19:06:08.675Z",
+  "source_draft": "campaigns/instagram/drafts/../approved/2026-12-25-hero-six-03-coordinate-v1.md",
   "image_files": [
     "instagram/2026/12/fn_hero_six_03_coordinate_2026_12_17/social-ops-insta-04-hero-series-slide-1-v1.jpg",
     "instagram/2026/12/fn_hero_six_03_coordinate_2026_12_17/social-ops-insta-04-hero-series-slide-2-v1.jpg"
   ],
   "slide_count": 2,
   "checksum_sha256": [
-    "3e46c24278555011fc151649808dbbcffea3fc61f3f15c4be6e100ba3a4c7e0b",
-    "1428297cc42529ce4a2848bd247d2073ace6db650e705c2c94d983694415f980"
+    "83d93feeae9f968105b6e32f8bcd2f3386c0c905a01135b3641413fd6949cc78",
+    "19fdb83ad6176b60902e1efa1a98b9f89115fbbec9efb076c48775cef226d8c9"
   ]
 }
