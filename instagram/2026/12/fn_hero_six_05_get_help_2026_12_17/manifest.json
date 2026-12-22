@@ -3,15 +3,15 @@
   "template_key": "social-ops-insta-04-hero-series",
   "html_template": "social-ops-insta-04-hero-series.html",
   "renderer": "puppeteer",
-  "rendered_at": "2026-12-17T11:23:09.329Z",
-  "source_draft": "campaigns/instagram/drafts/2026-12-30-hero-six-05-get-help-v1.md",
+  "rendered_at": "2026-12-22T18:24:27.926Z",
+  "source_draft": "campaigns/instagram/drafts/../approved/2026-12-30-hero-six-05-get-help-v1.md",
   "image_files": [
     "instagram/2026/12/fn_hero_six_05_get_help_2026_12_17/social-ops-insta-04-hero-series-slide-1-v1.jpg",
     "instagram/2026/12/fn_hero_six_05_get_help_2026_12_17/social-ops-insta-04-hero-series-slide-2-v1.jpg"
   ],
   "slide_count": 2,
   "checksum_sha256": [
-    "31363c5f41d96047b6404a294b549f9a11a161d0ee9b265bb11417f1da0e2ab0",
-    "777e6953356c9f283c2bc02d5cf40583f30e0f5a9072dce452455a39e53e3d75"
+    "5675e56c72c7783c7af54c7c9176976a75e2c8c638709ce9bdf7d6c83fb2bc8a",
+    "d34a988280ed7dd5d93f84010455676f09b7625832d7535341dd4d835bf8b0dc"
   ]
 }
