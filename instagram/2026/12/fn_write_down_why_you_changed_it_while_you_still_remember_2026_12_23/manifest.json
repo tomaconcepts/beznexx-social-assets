@@ -1,0 +1,171 @@
+{
+  "campaign_id": "fn_write_down_why_you_changed_it_while_you_still_remember_2026_12_23",
+  "template_key": "social-ops-insta-03",
+  "layer": 5,
+  "layer5_frame": "design_handoff_social_diagram_kit/social-diagram-kit/05-social-post-frames/post-06-founder-chaos-balanced-v1.html",
+  "layer5_frame_id": "founder_chaos",
+  "layer7_confidence": 0.86,
+  "renderer": "puppeteer-layer5",
+  "rendered_at": "2026-12-23T11:50:11.116Z",
+  "source_draft": "campaigns/instagram/drafts/2026-12-23-fn_write_down_why_you_changed_it_while_you_still_remember_2026_12_23-v1.md",
+  "image_file": "instagram/2026/12/fn_write_down_why_you_changed_it_while_you_still_remember_2026_12_23/post-06-founder-chaos-balanced-v1-v1.jpg",
+  "checksum_sha256": "d6b28431fee17c631a3ecd568dd5000b03b7935afeca741a1223d75597f2a1d5",
+  "dimensions": {
+    "width": 1080,
+    "height": 1350
+  },
+  "render_instruction": {
+    "schema_version": "1.0",
+    "instruction_id": "ri_fn_write_down_why_you_changed_it_while_you_still_remember_2026_12_23_v1_founder_chaos",
+    "created_at": "2026-12-23T11:49:55.017Z",
+    "source": {
+      "craddle_export_id": "fn_write_down_why_you_changed_it_while_you_still_remember_2026_12_23",
+      "campaign_pillar": "show_credible_progress",
+      "gtm_theme": "explainable_change"
+    },
+    "strategy": {
+      "funnel_stage": "explanation",
+      "pain_code": "FRAG",
+      "audience_cohort": "the_fragmented",
+      "cta_policy": "soft",
+      "primary_channel": "instagram"
+    },
+    "template": {
+      "format_family": "founder_chaos",
+      "post_id": "post-06-founder-chaos",
+      "variant": "cover",
+      "layer5_frame": "design_handoff_social_diagram_kit/social-diagram-kit/05-social-post-frames/post-06-founder-chaos-balanced-v1.html",
+      "selection": {
+        "frame_id": "founder_chaos",
+        "production_name": "Founder Chaos / Coherence Frame",
+        "confidence": 0.86,
+        "score": 86,
+        "reasons": [
+          "preferred format before_after mapped to founder_chaos",
+          "campaign pillar matched show_credible_progress",
+          "feature area mismatch for studio",
+          "pain code matched FRAG",
+          "semantic match: scattered",
+          "derived signal match: fragmentation"
+        ],
+        "signals": [
+          "fragmentation",
+          "evidence",
+          "change_sequence",
+          "authority"
+        ],
+        "rejected": [
+          {
+            "frame_id": "field_note",
+            "score": 76,
+            "reasons": [
+              "campaign pillar matched show_credible_progress",
+              "feature area matched studio",
+              "pain code matched FRAG"
+            ]
+          },
+          {
+            "frame_id": "build_in_public",
+            "score": 68,
+            "reasons": [
+              "campaign pillar matched show_credible_progress",
+              "feature area matched studio",
+              "semantic match: what changed, explain what changed"
+            ]
+          },
+          {
+            "frame_id": "alpha_launch",
+            "score": 50,
+            "reasons": [
+              "campaign pillar matched show_credible_progress",
+              "feature area matched studio",
+              "pain code matched FRAG"
+            ]
+          },
+          {
+            "frame_id": "milestone_evidence",
+            "score": 31,
+            "reasons": [
+              "campaign pillar matched show_credible_progress",
+              "feature area mismatch for studio",
+              "semantic match: evidence"
+            ]
+          }
+        ],
+        "message_flow": [
+          "chip",
+          "diagram_label",
+          "eyebrow",
+          "headline",
+          "body",
+          "conclusion",
+          "cta"
+        ]
+      }
+    },
+    "copy": {
+      "quote": "Write down why you changed it, while you still remember",
+      "context": "A founder note on recording the reason behind a design change at the moment it happens, so a later update can explain what changed and why.",
+      "context_secondary": "# Write down why you changed it, while you still remember.",
+      "cta": {
+        "policy": "soft",
+        "label": "Sign up with BezNexx — beznexx.com"
+      },
+      "slots": {
+        "fc-chip": "Coherence",
+        "fc-diagram-label": "Scattered &rarr; recorded",
+        "fc-eyebrow": "From chaos to order",
+        "fc-headline": "Write down why you changed<br>it, while you still remember<span class=\"dot\">.</span>",
+        "fc-body": "A founder note on recording the reason behind a design change at the moment it happens, so a later update can explain what changed and why.",
+        "fc-conclusion": "BezNexx gives scattered work one record before memory has to defend it.",
+        "fc-cta": "Sign up with BezNexx — beznexx.com"
+      }
+    },
+    "layout": {
+      "font_tier": "lg",
+      "headline_lines": 4,
+      "text_fit": {
+        "quote": {
+          "font_tier": "lg",
+          "max_lines": 3,
+          "line_count": 2,
+          "overflow_action": "pass"
+        },
+        "context": {
+          "font_tier": "sm",
+          "max_lines": 5,
+          "line_count": 5,
+          "overflow_action": "pass"
+        },
+        "context_secondary": {
+          "font_tier": "lg",
+          "max_lines": 3,
+          "line_count": 2,
+          "overflow_action": "pass"
+        }
+      }
+    },
+    "photo": {
+      "category": "founder-chaos",
+      "src": "design_handoff_social_diagram_kit/social-diagram-kit/05-social-post-frames/photos/founder-chaos.webp",
+      "treatment": "duo",
+      "status": "resolved"
+    },
+    "diagram": {
+      "id": "before_after",
+      "label": "Scattered to recorded"
+    },
+    "channels": [
+      {
+        "surface": "instagram-feed",
+        "ratio": "4x5",
+        "w": 1080,
+        "h": 1350
+      }
+    ],
+    "validation": {
+      "status": "pass",
+      "reasons": []
+    }
+  }
+}
